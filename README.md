@@ -1,6 +1,6 @@
 # LLM-Powered Mini Agentic Harness
 
-An interview-ready, LLM-powered customer-support workflow. It uses three specialist agents: a policy researcher, response planner, and reviewer. A coordinator provides the harness around them: shared state, safe tools, guardrails, retries, audit tracing, and offline tests.
+LLM-powered customer-support workflow. It uses three specialist agents: a policy researcher, response planner, and reviewer. A coordinator provides the harness around them: shared state, safe tools, guardrails, retries, audit tracing, and offline tests.
 
 ## Run
 
