@@ -28,4 +28,4 @@ Customer request -> Coordinator -> Research LLM -> Planner LLM -> Reviewer LLM -
                     TaskState      KB tool       ticket tool      safety gate
 ```
 
-The LLM produces language, but the Python harness controls routing, access to tools, PII redaction, retries, tracing, and approval. This makes the project a workflow-style multi-agent system rather than a single chatbot prompt.
+The LLM produces language, but the Python harness controls routing, access to tools, PII redaction, retries, tracing, and approval. This makes the project a workflow-style multi-agent system rather than a single chatbot prompt .
